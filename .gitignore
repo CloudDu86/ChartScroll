@@ -1,0 +1,7 @@
+# Ignore compiled MetaTrader indicator files
+*.ex5
+*.ex4
+
+# Ignore common editor folders
+.idea/
+.vscode/
